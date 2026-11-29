@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selected Engineering &amp; AI Research</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Clean Sans-Serif Font: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          colors: {
+            ink: '#141517',
+            muted: '#3f444c',
+            subtle: '#6b7280',
+            surface: '#fafaf9',
+            hairline: '#e8e7e3',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Smooth subtle zoom for compact editorial thumbnails */
+    .project-row:hover .project-thumb {
+      transform: scale(1.035);
+    }
+  </style>
+</head>
+<body class="bg-white text-ink font-sans antialiased selection:bg-gray-900 selection:text-white">
+
+  <!-- Main Container -->
+  <div id="top" class="max-w-4xl mx-auto px-6 sm:px-10 py-16 sm:py-24">
+
+    <header class="pb-12 sm:pb-14 border-b border-hairline">
+      <a href="index.html" class="inline-block text-sm text-subtle hover:text-ink transition-colors mb-5">&larr; Home</a>
+      <h1 class="text-3xl sm:text-5xl font-semibold tracking-tight text-ink leading-[1.15] mb-5 max-w-3xl">
+        Selected Engineering &amp; AI Research
+      </h1>
+      <p class="text-base sm:text-lg text-muted max-w-2xl leading-relaxed font-normal">
+        An archive of production machine learning architectures, real-time edge inference pipelines, classical vision algorithms, and multi-agent retrieval systems.
+      </p>
+    </header>
+
+    <!-- Projects Showcase: Alternating Compact Side-by-Side Thumbnails -->
+    <main id="projects-container" class="divide-y divide-hairline">
+
+      <!-- Project 01: Image Left, Text Right -->
+      <article id="project-01" class="project-row py-10 sm:py-12 flex flex-col sm:flex-row items-start sm:items-center gap-7 sm:gap-9">
+        <div class="w-full sm:w-56 md:w-60 shrink-0 aspect-[4/3] overflow-hidden rounded-xl border border-[#eae9e5] bg-surface shadow-xs">
+          <img
+            src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=85"
+            alt="Abstract generative neural diffusion light visualization"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x450/FAF9F6/141517?text=Stable+Diffusion';"
+            class="project-thumb w-full h-full object-cover transition-transform duration-500 ease-out"
+          />
+        </div>
+        <div class="flex-1 min-w-0">
+          <h2 class="text-xl sm:text-[22px] font-semibold tracking-tight text-ink leading-snug mb-3">
+            Multimodal Stable Diffusion + LoRA
+          </h2>
+          <p class="text-[15px] text-muted leading-[1.76]">
+            This is a text-to-image generation model where U-Net is used, which is wrapped around a VAE. Its decoder reconstructs the real images from the output of VAE decoder which denoising the latent space vectors noised by the encoder. Used KL divergence or relative entropy as a loss function and data drift prediction. The text embedding vectors are coming from a CLIP encoder, which uses contrastive loss along with image embeddings. Used a float16 base pre-trained model on a custom dataset and a cosine learning rate scheduler with an 8-bit Adam optimizer for stable training.
+          </p>
+        </div>
+      </article>
+
+      <!-- Project 02: Text Left, Image Right -->
+      <article id="project-02" class="project-row py-10 sm:py-12 flex flex-col sm:flex-row-reverse items-start sm:items-center gap-7 sm:gap-9">
+        <div class="w-full sm:w-56 md:w-60 shrink-0 aspect-[4/3] overflow-hidden rounded-xl border border-[#eae9e5] bg-surface shadow-xs">
+          <img
+            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=85"
+            alt="Modern architectural interior room geometry for 3D reconstruction"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x450/FAF9F6/141517?text=3D+Reconstruction';"
+            class="project-thumb w-full h-full object-cover transition-transform duration-500 ease-out"
+          />
+        </div>
+        <div class="flex-1 min-w-0">
+          <h2 class="text-xl sm:text-[22px] font-semibold tracking-tight text-ink leading-snug mb-3">
+            RGB-D 3D Geometric Reconstruction with AR/VR/LiDAR Data
+          </h2>
+          <p class="text-[15px] text-muted leading-[1.76]">
+            Integrated the 3D reconstruction of home layout meshes and point clouds for reorganizing objects and interiors with Vastu. Built Jacobian function based odometry using photometry and depth maps. Aligned the camera extrinsics and world geometry to get the real coordinates to create TSDF fusion of 3D-point clouds and meshes. Optimized surfaces with Gaussian splatting. Used RANSAC for feature extraction and plane extraction to get exact measurements and layouts. Optimized the microservices-based backend using AWS SQS-based job queues for load management and a PostGIS database.
+          </p>
+        </div>
+      </article>
+
+      <!-- Project 03: Image Left, Text Right -->
+      <article id="project-03" class="project-row py-10 sm:py-12 flex flex-col sm:flex-row items-start sm:items-center gap-7 sm:gap-9">
+        <div class="w-full sm:w-56 md:w-60 shrink-0 aspect-[4/3] overflow-hidden rounded-xl border border-[#eae9e5] bg-surface shadow-xs">
+          <img
+            src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=85"
+            alt="Industrial manufacturing engineer wearing protective helmet"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x450/FAF9F6/141517?text=PPE+Compliance';"
+            class="project-thumb w-full h-full object-cover transition-transform duration-500 ease-out"
+          />
+        </div>
+        <div class="flex-1 min-w-0">
+          <h2 class="text-xl sm:text-[22px] font-semibold tracking-tight text-ink leading-snug mb-3">
+            PPE Compliance for Factory Workers
+          </h2>
+          <p class="text-[15px] text-muted leading-[1.76]">
+            Built custom training pipelines for YOLOv11 to detect the ROI and then perform binary-class object detection with a sigmoid activation function. Associated the ByteTrack multi-object tracking algorithm with the detection model to assign unique IDs to track objects across frames and handled occlusion problems using ReID. Used ONNX and TensorRT engine optimization, quantized the model to FP16. Performed 12 CCTV camera RTSP inferences with NVIDIA's DeepStream framework on RTX 4080, achieving 200 ms latency at 15 FPS with 93 mAP50 and 87 mAP50-95.
+          </p>
+        </div>
+      </article>
+
+      <!-- Project 04: Text Left, Image Right -->
+      <article id="project-04" class="project-row py-10 sm:py-12 flex flex-col sm:flex-row-reverse items-start sm:items-center gap-7 sm:gap-9">
+        <div class="w-full sm:w-56 md:w-60 shrink-0 aspect-[4/3] overflow-hidden rounded-xl border border-[#eae9e5] bg-surface shadow-xs">
+          <img
+            src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=85"
+            alt="Transparent water surface ripples and reflections for spill segmentation"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x450/FAF9F6/141517?text=SegFormer+Spills';"
+            class="project-thumb w-full h-full object-cover transition-transform duration-500 ease-out"
+          />
+        </div>
+        <div class="flex-1 min-w-0">
+          <h2 class="text-xl sm:text-[22px] font-semibold tracking-tight text-ink leading-snug mb-3">
+            SegFormer-B01 for Image Segmentation
+          </h2>
+          <p class="text-[15px] text-muted leading-[1.76]">
+            Trained a self-attention-based MLP (multi-layer perceptron) transformer model for semantic segmentation of liquid spills. Created a custom dataset for indoor and outdoor conditions while making sure it performed well on tiny, medium, large, and transparent spills, including water. Added hard negatives and prevented data leakage through pHash clustering, reducing the number of false negatives and helping achieve 91% precision in such a false-alarm-prone problem. cross-entropy &amp; Dice loss with a 50-50 weighting to achieve precise binary-class classification and tiny object detection.
+          </p>
+        </div>
+      </article>
+
+      <!-- Project 05: Image Left, Text Right -->
+      <article id="project-05" class="project-row py-10 sm:py-12 flex flex-col sm:flex-row items-start sm:items-center gap-7 sm:gap-9">
+        <div class="w-full sm:w-56 md:w-60 shrink-0 aspect-[4/3] overflow-hidden rounded-xl border border-[#eae9e5] bg-surface shadow-xs">
+          <img
+            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=85"
+            alt="Minimalist architectural wall and floor plane boundary"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x450/FAF9F6/141517?text=U-Net+ResNet';"
+            class="project-thumb w-full h-full object-cover transition-transform duration-500 ease-out"
+          />
+        </div>
+        <div class="flex-1 min-w-0">
+          <h2 class="text-xl sm:text-[22px] font-semibold tracking-tight text-ink leading-snug mb-3">
+            U-Net with ResNet Encoder
+          </h2>
+          <p class="text-[15px] text-muted leading-[1.76]">
+            Used U-Net with a ResNet-50 encoder for wall-floor boundary segmentation, using a small dataset of approximately 1.5K images labeled with an automated pipeline of SAM and YOLO-World, with human optimization and horizontal flipping augmentations. Used He weight initialization and batch normalization layers along with residual learning blocks to reduce the risk of vanishing gradients and softmax activation functions in the fully connected layers to obtain probability distributions among the classes. Achieved a 90 mIoU score with multiclass classification. Used MLflow and TensorBoard for model and dataset registry and training curve tracking.
+          </p>
+        </div>
+      </article>
+
+      <!-- Project 06: Text Left, Image Right -->
+      <article id="project-06" class="project-row py-10 sm:py-12 flex flex-col sm:flex-row-reverse items-start sm:items-center gap-7 sm:gap-9">
+        <div class="w-full sm:w-56 md:w-60 shrink-0 aspect-[4/3] overflow-hidden rounded-xl border border-[#eae9e5] bg-surface shadow-xs">
+          <img
+            src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=85"
+            alt="Overhead roadway perspective of moving vehicles for classical vision tracking"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x450/FAF9F6/141517?text=Classical+Vision';"
+            class="project-thumb w-full h-full object-cover transition-transform duration-500 ease-out"
+          />
+        </div>
+        <div class="flex-1 min-w-0">
+          <h2 class="text-xl sm:text-[22px] font-semibold tracking-tight text-ink leading-snug mb-3">
+            Real-Time Object detection Algorithm hand-crafted (No Deep Learning)
+          </h2>
+          <p class="text-[15px] text-muted leading-[1.76]">
+            Performed linear algebra-based classical computer vision algorithms to detect cars running on roads from a stable camera setup. Performed object detection using a background subtractor on edges extracted by the Canny edge detector. Performed Gaussian filtering and morphology to smooth the output. Detections were based on handcrafted features using static thresholds and temporal voting.
+          </p>
+        </div>
+      </article>
+
+      <!-- Project 07: Image Left, Text Right -->
+      <article id="project-07" class="project-row py-10 sm:py-12 flex flex-col sm:flex-row items-start sm:items-center gap-7 sm:gap-9">
+        <div class="w-full sm:w-56 md:w-60 shrink-0 aspect-[4/3] overflow-hidden rounded-xl border border-[#eae9e5] bg-surface shadow-xs">
+          <img
+            src="https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=800&q=85"
+            alt="Printed document typography and text extraction sheets"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x450/FAF9F6/141517?text=PaddleOCR';"
+            class="project-thumb w-full h-full object-cover transition-transform duration-500 ease-out"
+          />
+        </div>
+        <div class="flex-1 min-w-0">
+          <h2 class="text-xl sm:text-[22px] font-semibold tracking-tight text-ink leading-snug mb-3">
+            PaddleOCR Detection and Recognition for OCR
+          </h2>
+          <p class="text-[15px] text-muted leading-[1.76]">
+            Fine-tuned two PaddleOCR models – PaddleOCR v4 detection and PaddleOCR v4 recognition – comparing the results with previous v3 versions, performing hyperparameter tuning, and optimizing the config.yml file with cosine learning rate scheduling and L2 regularization to reduce the risk of overfitting. Used PaddlePaddle-GPU hardware acceleration. The recognition model is built on a CNN backbone (MobileNetV3) with global/local mixing blocks for efficient lower-level device support. The entire model was trained on a cloud NVIDIA T4 GPU with 12 GB of VRAM.
+          </p>
+        </div>
+      </article>
+
+      <!-- Project 08: Text Left, Image Right -->
+      <article id="project-08" class="project-row py-10 sm:py-12 flex flex-col sm:flex-row-reverse items-start sm:items-center gap-7 sm:gap-9">
+        <div class="w-full sm:w-56 md:w-60 shrink-0 aspect-[4/3] overflow-hidden rounded-xl border border-[#eae9e5] bg-surface shadow-xs">
+          <img
+            src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=85"
+            alt="Broadcast studio condenser microphone for speech diarization"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x450/FAF9F6/141517?text=Pyannote+Diarization';"
+            class="project-thumb w-full h-full object-cover transition-transform duration-500 ease-out"
+          />
+        </div>
+        <div class="flex-1 min-w-0">
+          <h2 class="text-xl sm:text-[22px] font-semibold tracking-tight text-ink leading-snug mb-3">
+            Fine-Tuning Speaker Diarization – Pyannote
+          </h2>
+          <p class="text-[15px] text-muted leading-[1.76]">
+            Fine-tuned a speaker diarization model from Pyannote using the Hugging Face library, improving the voice activity detection (VAD) models used in voice bots, improving responsiveness and overall user experience with more realistic conversation interruptions. Performed an evaluation of the fine-tuned model with a test dataset and achieved an 8% reduction in DER (Diarization Error Rate) from the base model.
+          </p>
+        </div>
+      </article>
+
+      <!-- Project 09: Image Left, Text Right -->
+      <article id="project-09" class="project-row py-10 sm:py-12 flex flex-col sm:flex-row items-start sm:items-center gap-7 sm:gap-9">
+        <div class="w-full sm:w-56 md:w-60 shrink-0 aspect-[4/3] overflow-hidden rounded-xl border border-[#eae9e5] bg-surface shadow-xs">
+          <img
+            src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=85"
+            alt="Acoustic audio mixing console and frequency signal processing"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x450/FAF9F6/141517?text=CNN+Audio';"
+            class="project-thumb w-full h-full object-cover transition-transform duration-500 ease-out"
+          />
+        </div>
+        <div class="flex-1 min-w-0">
+          <h2 class="text-xl sm:text-[22px] font-semibold tracking-tight text-ink leading-snug mb-3">
+            CNN-Based Audio Classifier for Voice/Male Detection
+          </h2>
+          <p class="text-[15px] text-muted leading-[1.76]">
+            Built an end-to-end CNN training pipeline with three Conv2D layers and adaptive average pooling for identifying and extracting patterns from audio data, converting WAV files into mel-spectrograms for image-like signal processing. Collected custom voice and beep sound samples, and trained a voice/male detector or classifier for voice bots. This was done to save API costs in TTS-LLM-TTS based voice bots used in cold calling.
+          </p>
+        </div>
+      </article>
+
+      <!-- Project 10: Text Left, Image Right -->
+      <article id="project-10" class="project-row py-10 sm:py-12 flex flex-col sm:flex-row-reverse items-start sm:items-center gap-7 sm:gap-9">
+        <div class="w-full sm:w-56 md:w-60 shrink-0 aspect-[4/3] overflow-hidden rounded-xl border border-[#eae9e5] bg-surface shadow-xs">
+          <img
+            src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=85"
+            alt="Cloud microservice server infrastructure for RAG agent orchestration"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x450/FAF9F6/141517?text=CS+Agent';"
+            class="project-thumb w-full h-full object-cover transition-transform duration-500 ease-out"
+          />
+        </div>
+        <div class="flex-1 min-w-0">
+          <h2 class="text-xl sm:text-[22px] font-semibold tracking-tight text-ink leading-snug mb-3">
+            Node Orchestration-Based CS Agent
+          </h2>
+          <p class="text-[15px] text-muted leading-[1.76]">
+            This is a RAG- and database-knowledge-based conversational AI bot built on LangChain with a human-in-the-loop approach. It uses fine-tuned DistilBERT for intent classification of queries, as well as identifying injections and insecure queries. It uses reranking RAG and retrieves information through a hybrid approach (cosine similarity + TF-IDF) from the Qdrant vector database, where company policies are vectorized. It uses PostgreSQL for the remaining data queries through multiple orchestration tools to resolve customer queries. The Gemini API is used here as the LLM reasoning agent. All microservices are deployed on a FastAPI backend with OAuth tokens. The whole application is Dockerized and deployed on GCP. Enabled the CI/CD pipeline for further scaling.
+          </p>
+        </div>
+      </article>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="pt-10 border-t border-hairline flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-subtle">
+      <span>AI / ML Systems Architecture Portfolio</span>
+      <a href="#top" class="hover:text-ink transition-colors">Back to top &uarr;</a>
+    </footer>
+
+  </div>
+</body>
+</html>
