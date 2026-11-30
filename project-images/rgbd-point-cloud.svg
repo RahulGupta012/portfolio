@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="74" y1="39" x2="882" y2="688" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172638"/>
+      <stop offset="1" stop-color="#0B111B"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="257" y1="519" x2="716" y2="584" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#37C8C0" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#8A7BFF" stop-opacity=".25"/>
+    </linearGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse" patternTransform="skewY(-27)">
+      <path d="M38 0H0V38" stroke="#71839B" stroke-opacity=".14"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="720" rx="28" fill="url(#bg)"/>
+  <circle cx="731" cy="154" r="209" fill="#4262B2" opacity=".12"/>
+  <path d="M75 594 460 371l422 243-385 80L75 594Z" fill="url(#grid)" stroke="#8798B2" stroke-opacity=".16"/>
+  <path d="m222 457 227-132 270 157-230 137-267-162Z" fill="url(#floor)" stroke="#61D7D1" stroke-width="2"/>
+  <path d="m222 457 1-190 225-128v186L222 457Z" fill="#23374A" fill-opacity=".72" stroke="#8A9BB0" stroke-opacity=".6" stroke-width="2"/>
+  <path d="m448 325 1-186 270 153v190L448 325Z" fill="#24374F" fill-opacity=".66" stroke="#8A9BB0" stroke-opacity=".6" stroke-width="2"/>
+  <path d="m310 405 141-82v-87l-141 81v88Zm190-110 142 81v-86l-142-81v86Z" fill="#8BA3B9" fill-opacity=".15" stroke="#B2C7D8" stroke-opacity=".65" stroke-width="2"/>
+  <path d="m223 457 226-132 270 157M449 325v269M223 267l226 58 270-33M310 317l189 62 143-3M365 286l184 106M280 423l167 103 213-117" stroke="#91DAD8" stroke-opacity=".55" stroke-width="1.5"/>
+  <g fill="#B5FFF5">
+    <circle cx="247" cy="280" r="3"/><circle cx="272" cy="294" r="2.5"/><circle cx="303" cy="308" r="3"/><circle cx="328" cy="285" r="2"/><circle cx="358" cy="303" r="3"/>
+    <circle cx="384" cy="273" r="2.5"/><circle cx="407" cy="294" r="2"/><circle cx="432" cy="276" r="3"/><circle cx="252" cy="324" r="2"/><circle cx="287" cy="342" r="3"/>
+    <circle cx="320" cy="350" r="2.5"/><circle cx="349" cy="332" r="2"/><circle cx="382" cy="357" r="3"/><circle cx="411" cy="335" r="2"/><circle cx="245" cy="375" r="2.5"/>
+    <circle cx="281" cy="394" r="2"/><circle cx="316" cy="407" r="3"/><circle cx="353" cy="390" r="2"/><circle cx="388" cy="410" r="2.5"/><circle cx="418" cy="387" r="2"/>
+    <circle cx="473" cy="172" r="2.5"/><circle cx="501" cy="187" r="3"/><circle cx="531" cy="175" r="2"/><circle cx="561" cy="195" r="3"/><circle cx="591" cy="211" r="2"/>
+    <circle cx="621" cy="225" r="2.5"/><circle cx="652" cy="236" r="3"/><circle cx="687" cy="251" r="2"/><circle cx="476" cy="223" r="2"/><circle cx="508" cy="240" r="3"/>
+    <circle cx="540" cy="256" r="2"/><circle cx="572" cy="270" r="2.5"/><circle cx="607" cy="284" r="3"/><circle cx="644" cy="300" r="2"/><circle cx="680" cy="320" r="2.5"/>
+    <circle cx="477" cy="277" r="3"/><circle cx="514" cy="294" r="2"/><circle cx="551" cy="311" r="2.5"/><circle cx="589" cy="331" r="2"/><circle cx="626" cy="350" r="3"/>
+    <circle cx="665" cy="369" r="2"/><circle cx="250" cy="472" r="3"/><circle cx="292" cy="492" r="2"/><circle cx="337" cy="515" r="2.5"/><circle cx="378" cy="536" r="3"/>
+    <circle cx="422" cy="557" r="2"/><circle cx="470" cy="581" r="3"/><circle cx="520" cy="559" r="2"/><circle cx="564" cy="534" r="3"/><circle cx="612" cy="507" r="2"/>
+    <circle cx="657" cy="481" r="2.5"/><circle cx="706" cy="465" r="3"/><circle cx="738" cy="494" r="2"/><circle cx="698" cy="531" r="3"/><circle cx="649" cy="557" r="2"/>
+  </g>
+  <path d="M779 113v77m0 0-13-15m13 15 13-15" stroke="#F59E76" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M779 190h72m0 0-15-13m15 13-15 13" stroke="#75D7CE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="50" y="46" width="179" height="38" rx="19" fill="#22364A" stroke="#60758D" stroke-opacity=".5"/>
+  <circle cx="72" cy="65" r="5" fill="#68DCCF"/><text x="88" y="70" fill="#D9E7F4" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.5">RGB-D RECONSTRUCTION</text>
+  <rect x="50" y="618" width="157" height="48" rx="12" fill="#1B2A3A" stroke="#526A83" stroke-opacity=".55"/>
+  <text x="67" y="639" fill="#8CA5BC" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.6">FUSED GEOMETRY</text>
+  <text x="67" y="656" fill="#DDFCF7" font-family="Arial,sans-serif" font-size="14">MESH + POINT CLOUD</text>
+</svg>

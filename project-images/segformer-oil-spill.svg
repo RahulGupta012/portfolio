@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="111" y1="75" x2="823" y2="672" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#253341"/><stop offset="1" stop-color="#111820"/>
+    </linearGradient>
+    <linearGradient id="oil" x1="360" y1="369" x2="701" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9A43B" stop-opacity=".9"/><stop offset=".48" stop-color="#BD6C33" stop-opacity=".88"/><stop offset="1" stop-color="#68465D" stop-opacity=".88"/>
+    </linearGradient>
+    <pattern id="floor" width="54" height="54" patternUnits="userSpaceOnUse" patternTransform="perspective(120) rotate(0)">
+      <path d="M54 0H0V54" stroke="#92A0A8" stroke-opacity=".12"/>
+    </pattern>
+    <pattern id="mask" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 0 16 16M16 0 0 16" stroke="#70E1C0" stroke-opacity=".27"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="720" rx="28" fill="url(#bg)"/>
+  <path d="M0 319 960 236v484H0V319Z" fill="#303941"/>
+  <path d="M0 319 960 236v484H0V319Z" fill="url(#floor)"/>
+  <path d="M0 263h960M0 290h960" stroke="#B7C0C6" stroke-opacity=".22" stroke-width="3"/>
+  <path d="M74 263V97h134v166m43 0V72h175v191m58 0V111h143v152m65 0V82h173v154" stroke="#AEB8BE" stroke-opacity=".42" stroke-width="8"/>
+  <path d="M109 263v-75h58v75m126 0V139h81v124m96 0v-63h85v63m103 0V150h86v106m82-7v-77h92v75" stroke="#D49B48" stroke-opacity=".36" stroke-width="4"/>
+  <path d="m110 656 225-161 152 39 172-103 210 119-267 109H110Z" fill="url(#oil)"/>
+  <path d="m110 656 225-161 152 39 172-103 210 119-267 109H110Z" fill="url(#mask)" stroke="#70E1C0" stroke-width="4"/>
+  <path d="m169 615 129-92m-69 116 147-105m24 49 174-92m-113 124 148-94m17 54 146-81" stroke="#FFD887" stroke-opacity=".75" stroke-width="5" stroke-linecap="round"/>
+  <path d="M259 410h110v92H259zM259 410l33-24h110v92l-33 24" stroke="#B9C9D2" stroke-opacity=".5" stroke-width="4"/>
+  <path d="M298 386v114m38-114v114m-77-69h110m-110 35h110" stroke="#B9C9D2" stroke-opacity=".3" stroke-width="2"/>
+  <path d="M164 397h236v161H164z" stroke="#55D9BD" stroke-width="3" stroke-dasharray="9 8"/>
+  <rect x="164" y="371" width="181" height="26" rx="6" fill="#55D9BD"/>
+  <text x="176" y="389" fill="#10251F" font-family="Arial,sans-serif" font-size="12" font-weight="700">SEGFORMER • OIL SPILL</text>
+  <rect x="48" y="43" width="228" height="44" rx="11" fill="#11161C" fill-opacity=".8" stroke="#75828E" stroke-opacity=".4"/>
+  <circle cx="70" cy="65" r="6" fill="#FB6E66"/><text x="87" y="70" fill="#E8EDF2" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.5">PLANT CCTV 12</text>
+  <rect x="702" y="43" width="210" height="44" rx="11" fill="#14241F" stroke="#70E1C0" stroke-opacity=".5"/>
+  <path d="m722 66 8 8 15-18" stroke="#70E1C0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="756" y="70" fill="#C7F5E7" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">MASK • 91% CONF.</text>
+  <rect x="50" y="621" width="181" height="49" rx="12" fill="#10171D" fill-opacity=".88" stroke="#6E7D86" stroke-opacity=".5"/>
+  <circle cx="70" cy="646" r="7" fill="#DB8D44"/><text x="87" y="651" fill="#DCE5E9" font-family="Arial,sans-serif" font-size="13">OIL SPILL DETECTED</text>
+</svg>
